@@ -1,0 +1,49 @@
+{
+  "archetype": "HIGH_DRIFT_HIGH_DIVERGENCE",
+  "characterized_autonomy": 0.5895263772186549,
+  "characterized_drift": 0.0005297509855738625,
+  "characterized_entropy": 7.127905354367363,
+  "characterized_divergence": 0.5778623377314371,
+  "path_length": 6.9349027882744,
+  "raw_metrics": {
+    "autonomy": 0.9825439620310914,
+    "drift": 0.0006621887319673281,
+    "entropy": 14.255810708734726,
+    "divergence": 0.5778623377314371
+  },
+  "thresholds": {
+    "autonomy_high_index": 0.75,
+    "drift_critical_limit": 0.85,
+    "entropy_instability_point": 0.9,
+    "divergence_alert": 0.6
+  },
+  "metadata": {
+    "timestamp": "2026-12-01T14:31:27.553585+00:00",
+    "git_commit": "unknown",
+    "config": {
+      "dt": 0.1,
+      "n_states": 50,
+      "stimulus_levels": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "epsilon": 1e-12,
+      "latent_dim": 8
+    },
+    "weights": {
+      "autonomy": 0.6,
+      "drift": 0.8,
+      "entropy": 0.5,
+      "divergence": 1.0
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "metrics": "v2"
+    },
+    "target_vector": [
+      0.9993452202265988,
+      -0.03618185638259511
+    ]
+  }
+}

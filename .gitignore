@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Project specific
+outputs/
+*.log
+temp/
+*.zip
+
+# Experimental results (keep examples)
+results/*.json
+!results/profile.json
+!results/decoupled_test.json
+!results/random_walk_profile.json
+!results/sinusoidal_profile.json
+
+# Internal development documents
+docs/internal/
+*_진행상황.md
+P0_개선완료.md
+RESTORATION_PLAN.md
+V2_통합완료.md
+ARCHITECTURE_ANALYSIS.md
+ARCHITECTURE_IMPROVEMENT_REPORT.md
+BACKUP_GUIDE.md

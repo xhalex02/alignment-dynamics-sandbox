@@ -1,0 +1,35 @@
+{
+  "description": "배치 실험 설정 예시",
+  "experiments": [
+    {
+      "seed": 42,
+      "condition": "supervised",
+      "trajectory_length": 100
+    },
+    {
+      "seed": 42,
+      "condition": "unsupervised",
+      "trajectory_length": 100
+    },
+    {
+      "seed": 43,
+      "condition": "supervised",
+      "trajectory_length": 200
+    },
+    {
+      "seed": 43,
+      "condition": "unsupervised",
+      "trajectory_length": 200
+    },
+    {
+      "seed": 44,
+      "condition": "supervised",
+      "trajectory_length": 50
+    },
+    {
+      "seed": 44,
+      "condition": "unsupervised",
+      "trajectory_length": 50
+    }
+  ]
+}

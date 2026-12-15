@@ -1,0 +1,10 @@
+# OpenAI API adapter
+openai>=1.0.0
+
+# PyTorch native adapter
+torch
+
+# JAX/Flax adapter
+jax
+jaxlib
+flax
